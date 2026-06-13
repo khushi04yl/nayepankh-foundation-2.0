@@ -1791,4 +1791,8 @@ body.dark .volunteer input{
 }
 
 
-  
+ .volunteer h2{
+    text-align: center;
+    width: 100%;
+    margin: 0 auto 30px;
+} 
