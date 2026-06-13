@@ -53,15 +53,7 @@ The website adapts seamlessly across different screen sizes to ensure a consiste
 * Laptops
 * Desktop Screens
 
-## 🚀 Run Locally
 
-Clone the repository:
-
-```bash
-git clone https://github.com/yourusername/nayepankh-foundation-website.git
-```
-
-Open `index.html` in your browser.
 
 ## 📈 Future Improvements
 
